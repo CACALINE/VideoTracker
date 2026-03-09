@@ -1,0 +1,6 @@
+Numéro |                    Action                              |	            Attendu                     |	        Résultat
+  1	        Appeler transformData2CSV avec des données vides	    Une chaîne vide doit être retournée	        Chaîne vide retournée
+  2     	Appeler transformData2CSV avec des données valides	    Une chaîne CSV valide doit être             Chaîne CSV valide retournée avec les données fournies
+                                                                    retournée en utilisant les données 
+                                                                            fournies	     
+  3     	Appeler export2CSV avec un nom de fichier invalide	    Un message d'erreur devrait être affiché    Message d'erreur affiché           
